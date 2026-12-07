@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pagesurvey"
+version = "0.1.0"
+description = "A small, read-only browser crawler for public website summaries."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Jashid"}]
+dependencies = ["playwright>=1.50,<2"]
+
+[project.scripts]
+pagesurvey = "pagesurvey.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Belysarius/PageSurvey"
+Issues = "https://github.com/Belysarius/PageSurvey/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pagesurvey = ["extract.js"]

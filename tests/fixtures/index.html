@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><title>Example studio</title><meta name="description" content="A synthetic public page for crawler tests."></head>
+<body><h1>Initial heading</h1><p>Public information for a fictional studio.</p>
+<div style="display:none">HIDDEN_FIXTURE_VALUE</div>
+<form><label>FORM_FIXTURE_VALUE <input type="password" value="FORM_FIXTURE_VALUE"></label></form>
+<nav><a href="/about?variant=1#team">About</a><a href="/about?variant=2">About again</a>
+<a href="https://outside.example/">External site</a><a href="/blocked">Blocked by robots</a><a href="/missing">Missing</a></nav>
+<img src="/pixel.svg" alt="Synthetic blue square" width="80" height="80">
+<iframe src="/blocked" title="Excluded frame"></iframe>
+<script>
+document.querySelector('h1').textContent = 'Rendered heading';
+fetch('https://outside.example/track').catch(() => {});
+fetch('/write', {method:'POST',body:'TEST'}).catch(() => {});
+</script></body></html>

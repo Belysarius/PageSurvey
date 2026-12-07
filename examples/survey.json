@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "start_url": "https://example.test/",
+  "pages": [
+    {
+      "url": "https://example.test/",
+      "depth": 0,
+      "status_code": 200,
+      "title": "Example studio",
+      "description": "A synthetic public page for crawler tests.",
+      "language": "en",
+      "text": "Rendered heading Public information for a fictional studio. About About again External site Blocked by robots Missing",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Rendered heading"
+        }
+      ],
+      "text_truncated": false,
+      "links": [
+        {
+          "url": "https://example.test/about",
+          "text": "About",
+          "internal": true
+        },
+        {
+          "url": "https://outside.example/",
+          "text": "External site",
+          "internal": false
+        },
+        {
+          "url": "https://example.test/blocked",
+          "text": "Blocked by robots",
+          "internal": true
+        },
+        {
+          "url": "https://example.test/missing",
+          "text": "Missing",
+          "internal": true
+        }
+      ],
+      "images": [
+        {
+          "url": "https://example.test/pixel.svg",
+          "alt": "Synthetic blue square",
+          "width": 80,
+          "height": 80
+        }
+      ]
+    },
+    {
+      "url": "https://example.test/about",
+      "depth": 1,
+      "status_code": 200,
+      "title": "About the example",
+      "description": "",
+      "language": "en",
+      "text": "About This is synthetic fixture content. Home A deeper page",
+      "headings": [
+        {
+          "level": 1,
+          "text": "About"
+        }
+      ],
+      "text_truncated": false,
+      "links": [
+        {
+          "url": "https://example.test/",
+          "text": "Home",
+          "internal": true
+        },
+        {
+          "url": "https://example.test/second",
+          "text": "A deeper page",
+          "internal": true
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://example.test/missing",
+      "depth": 1,
+      "status_code": 404,
+      "error": "http_error",
+      "links": [],
+      "images": []
+    }
+  ],
+  "skipped_robots": 1,
+  "stop_reason": "complete"
+}
